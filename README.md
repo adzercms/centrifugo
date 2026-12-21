@@ -1,5 +1,5 @@
 # adzercms/centrifugo
 
-Live page updates through a Centrifugo server
+Connects a Centrifugo server that delivers page updates without reloading
 
 Read-only package repository: changes go to the monorepository https://github.com/adzercms/adzercms.
